@@ -1,9 +1,9 @@
 # Code Quality
 
 ## Contents 
-* Code Review Process
-* Code Review Checklist
-* Github Conventions
+* [Code Review Process](#Process)
+* [Code Review Checklist](#Checklist)
+* [Github Conventions](#Github)
 
 ## Code Review
 
