@@ -44,3 +44,40 @@ This checklist is for the benefit of the primary reviewer - aka YOU - the person
 + Appropriate use of logging
 + README updated?
 + Updates required for deployment?
+
+## GitHub
+
+### Use Atomic Commits
+
+As a general rule we should strive to keep commits atomic.
+
+That means any given commit should encapsulate a single irreducible feature, fix or improvement.
+
+For example, don't mix bug fixes with features. Try to keep the scope of the commit to a single purpose. This will help greatly with code reviews, rollback of changes and maintaining sanity in the repository log.
+
+## Effective Commit Messages
+
+Good commit messages are an effective way to communicate context about a change to other members of the development team.
+
+Let's adopt the following conventions:
+
+1. The first line is the subject
+2. All other lines contain the body
+3. Separate subject from body with a blank line
+4. Try to keep the subject to 60 characters max (GitHub truncates subjects longers than 69 chars with ellipsis)
+5. The subject should be a proper sentence, so capitalise it
+6. Do not end the subject line with a period
+7. Use the body to explain _what_ and _why_ versus _how_
+8. Wrap the body text at 72 characters
+
+Full background post to these guidelines here: [Git Commits](http://chris.beams.io/posts/git-commit/)
+
+## Branch Naming Conventions
+
+Features: feature/mapbs-{story id}/short-description
+
+E.g. feature/mapbs-118/list-all-courses
+
+Bugs: bug/short-description
+
+E.g. bug/fix-typo-course-list
