@@ -75,6 +75,16 @@ All Angular code must conform to the Standard Angular [style guide](https://angu
 
 ## GitHub
 
+### Branching model
+
+We will use the ["GitFlow"](http://nvie.com/posts/a-successful-git-branching-model/) branching model in this project
+
+master - This branch will contain code that will be deployed to the Production environment. ALL pull requests to master, will be reviewed by the TA on the project, and it will be the decision of the TA if it gets merged into the master branch.
+
+develop - This branch will be the local development branch which will be periodically updated through pull requests in a peer-reviewed manner. 
+
+Each feature should be maintained in its own branch and the develop branch should be merged into this periodically.
+
 ### Use Atomic Commits
 
 As a general rule we should strive to keep commits atomic.
