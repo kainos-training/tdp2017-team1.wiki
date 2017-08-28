@@ -47,7 +47,7 @@ This checklist is for the benefit of the primary reviewer - aka YOU - the person
 
 ## GitHub
 
-### Use Atomic Commits
+## Use Atomic Commits
 
 As a general rule we should strive to keep commits atomic.
 
