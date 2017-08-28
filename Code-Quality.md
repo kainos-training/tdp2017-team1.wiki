@@ -23,7 +23,7 @@ Code reviews are completed using the GitHub pull request mechanism, with the Pul
 
 Collaborative code review is now part of the standard GitHub feature set.
 
-See the following video for a summary: GitHub Code Review
+See the following video for a summary: [GitHub Code Review](https://www.youtube.com/watch?v=HW0RPaJqm4g&feature=youtu.be)
 
 ### Checklist
 
