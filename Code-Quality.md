@@ -47,7 +47,7 @@ This checklist is for the benefit of the primary reviewer - aka YOU - the person
 
 ## GitHub
 
-## Use Atomic Commits
+### Use Atomic Commits
 
 As a general rule we should strive to keep commits atomic.
 
@@ -55,7 +55,7 @@ That means any given commit should encapsulate a single irreducible feature, fix
 
 For example, don't mix bug fixes with features. Try to keep the scope of the commit to a single purpose. This will help greatly with code reviews, rollback of changes and maintaining sanity in the repository log.
 
-## Effective Commit Messages
+### Effective Commit Messages
 
 Good commit messages are an effective way to communicate context about a change to other members of the development team.
 
@@ -72,11 +72,11 @@ Let's adopt the following conventions:
 
 Full background post to these guidelines here: [Git Commits](http://chris.beams.io/posts/git-commit/)
 
-## Branch Naming Conventions
+### Branch Naming Conventions
 
 Features: feature/mapbs-{story id}/short-description
 
-E.g. feature/mapbs-118/list-all-courses
+E.g. feature/mapbs-004/list-all-courses
 
 Bugs: bug/short-description
 
