@@ -1,9 +1,10 @@
 # Code Quality
 
 ## Contents 
-* [Code Review Process](#Process)
-* [Code Review Checklist](#Checklist)
-* [Github Conventions](#Github)
+* [Code Review Process](#process)
+* [Code Review Checklist](#checklist)
+* [Github Conventions](#github)
+* [Angular Coding Standards](#angular)
 
 ## Code Review
 
@@ -44,6 +45,33 @@ This checklist is for the benefit of the primary reviewer - aka YOU - the person
 + Appropriate use of logging
 + README updated?
 + Updates required for deployment?
+
+## Coding Standards
+
+### Database
+
+For database we will be guided by the following conventions:
+
+* Object names are easily understood
+* Table names are not pluralized ("User" table not "Users")
+* Abbreviations are few, but allowed (i.e. Qty, Amt, etc.)
+* PascalCase used exclusively with the exception of certain column names (i.e. rowguid)
+* No underscores
+* Certain keywords are allowed (i.e. Name)
+* Stored procedures are prefaced with "usp"
+* Functions are prefaced with "ufn"
+
+### Angular
+
+#### Style Guide
+
+All Angular code must conform to the Standard Angular [style guide](https://angular.io/guide/styleguide).
+
+#### Naming
+
+* Routes should be named after the page they represent (e.g. the route handling Detailed Course Information should be named detailed-course-information.js)
+* Domain objects should be named after the data they represent (e.g. CourseDetails)
+* Data/Query objects should be named after the operation they perform (e.g. the data object used on the add course page to insert a course should be called insert-course)
 
 ## GitHub
 
